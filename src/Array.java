@@ -15,6 +15,6 @@ public class Array {
     }
     // Método inventado copia1
     public static void nuevometodo1() {
-        System.out.println("¡ADIOS desde la copia 1!");
+        System.out.println("¡adios desde la copia 1!");
     }
 }
