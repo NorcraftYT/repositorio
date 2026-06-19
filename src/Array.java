@@ -14,4 +14,8 @@ public class Array {
         // Mostramos el resultado final por pantalla
         System.out.println("La suma de todos los elementos es: " + suma);
     }
+    // Metodo inventado copia1
+    public static void nuevometodo2() {
+        System.out.println("¡ADIOS desde la copia 2!");
+    }
 }
